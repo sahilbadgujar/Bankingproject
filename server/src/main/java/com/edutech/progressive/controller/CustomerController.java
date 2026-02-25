@@ -62,5 +62,5 @@ public class CustomerController {
     public void deleteCustomer(int customerId) throws SQLException {
         csjpa.deleteCustomer(customerId);
     }
-
+    ///This controller controls customer behaviour
 }
