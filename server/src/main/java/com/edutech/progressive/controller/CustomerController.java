@@ -16,6 +16,7 @@ import java.util.List;
 @RestController
 @RequestMapping("/customers")
 public class CustomerController {
+    int hrugved=0;
     // @Autowired
     private CustomerService cs;
     // @Autowired
